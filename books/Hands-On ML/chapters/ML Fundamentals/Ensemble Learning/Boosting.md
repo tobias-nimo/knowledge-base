@@ -17,7 +17,7 @@ When training an AdaBoost classifier, the algorithm:
 
 Once trained, the ensemble predicts much like bagging or pasting, except **predictors have different weights** depending on their overall accuracy on the weighted training set.
 
-![[6-7.png]]
+![[handson-6-7.png]]
 > AdaBoost sequential training with instance weight updates.
 
 Let's take a closer look at the **AdaBoost algorithm**:
@@ -98,7 +98,7 @@ sum(tree.predict(X_new) for tree in (tree_reg1, tree_reg2, tree_reg3))
 # array([0.57356534, 0.0405142 , 0.66914249])
 ```
 
-![[6-9.png]]
+![[handson-6-9.png]]
 > Left: predictions of the three individual trees (each trained on the previous one's residuals). 
 > Right: ensemble's predictions, which gradually get better as trees are added.
 

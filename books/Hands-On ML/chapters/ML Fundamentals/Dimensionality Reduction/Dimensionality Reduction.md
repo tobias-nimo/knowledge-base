@@ -21,23 +21,23 @@ In most real-world problems, training instances are *not* spread out uniformly a
 
 For example, the 3D dataset below lies close to a 2D plane:
 
-![[7-2.png]]
+![[handson-7-2.png]]
 > A 3D dataset (small spheres) lying close to a 2D subspace.
 
 If you project every instance perpendicularly onto that subspace (the dashed lines connecting each point to the plane), you get a new 2D dataset. Its axes are new features $z_1$ and $z_2$ — the coordinates of the projections on the plane.
 
-![[7-3.png]]
+![[handson-7-3.png]]
 > The new 2D dataset after projection onto the subspace.
 
 ## Manifold Learning
 Projection is fast and often works well, but it's not always the best approach. The **subspace may twist and turn**, as in the [[Swiss Roll]] dataset:
 
-![[7-4.png]]
+![[handson-7-4.png]]
 > The Swiss roll: 3D points arranged in a rolled-up sheet.
 
 Simply projecting onto a plane (e.g. by dropping $x_3$) would squash the different layers of the roll together. What you actually want is to **unroll it** into a clean 2D dataset:
 
-![[7-5.png]]
+![[handson-7-5.png]]
 > Squashing by projecting onto a plane (left) versus unrolling the Swiss roll (right).
 
 The *Swiss Roll* is an example of a **2D manifold**: a 2D shape that's been **bent and twisted inside a higher-dimensional space**. More generally, a $d$-dimensional manifold is a part of an $n$-dimensional space (with $d < n$) that locally resembles a $d$-dimensional hyperplane. For the Swiss roll, $d = 2$ and $n = 3$: it locally looks like a 2D plane, but it's rolled up in the third dimension.
@@ -48,7 +48,7 @@ Think again about [[MNIST]]: handwritten digits are made of connected lines, hav
 
 The manifold assumption usually comes with an implicit companion: that the **task itself will be simpler** when expressed in the lower-dimensional manifold space. For the Swiss roll split into two classes, the decision boundary is a complicated surface in 3D but becomes a straight line once unrolled.
 
-![[7-6.png]]
+![[handson-7-6.png]]
 > The decision boundary may not always be simpler with lower dimensions.
 > Top row: a boundary that's complex in 3D becomes a straight line on the unrolled manifold.
 > Bottom row: a boundary at $x_1 = 5$ is a simple vertical plane in 3D but breaks into four separate line segments once unrolled.

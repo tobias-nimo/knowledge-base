@@ -8,7 +8,7 @@ Before you can project the training set onto a lower-dimensional hyperplane, you
 
 Consider a 2D dataset and three candidate 1D axes to project onto:
 
-![[7-7.png]]
+![[handson-7-7.png]]
 > Left: A 2D dataset, along with three different axes (i.e., 1D hyperplanes).
 > Right: The result of projecting the dataset onto each axis.
 
@@ -23,10 +23,10 @@ PCA finds the axis accounting for the largest amount of variance in the training
 
 The $i$-th axis is called the **$i$-th principal component** of the data. For example, in the figure below, the first two PCs are on the projection plane, and the third PC is the axis orthogonal to that plane.
 
-![[7-2.png]]
+![[handson-7-2.png]]
 
 After the projection, the first PC corresponds to the $z_1$ axis, and the second PC corresponds to the $z_2$ axis.
-![[7-3.png]]
+![[handson-7-3.png]]
 
 To find the principal components we use a standard matrix factorization technique called **singular value decomposition**, or #SVD, which decomposes the training set matrix $\mathbf{X}$ into the product $\mathbf{U} \, \mathbf{\Sigma} \, \mathbf{V}^\intercal$, where $\mathbf{V}$ contains the unit vectors defining all the PCs, in order:
 $$\mathbf{V} = \begin{pmatrix} \mid & \mid & & \mid \\ \mathbf{c}_1 & \mathbf{c}_2 & \cdots & \mathbf{c}_n \\ \mid & \mid & & \mid \end{pmatrix}$$
@@ -96,7 +96,7 @@ cumsum = np.cumsum(pca.explained_variance_ratio_)
 [...] # plot cumsum as a function of the number of dimensions.
 ```
 
-![[7-8.png]]
+![[handson-7-8.png]]
 > Explained variance as a function of the number of dimensions. In this case, you can see that reducing the dimensionality down to about 100 dimensions wouldn’t lose too much explained variance.
 
 >[!tip] Speed and size vs. performance

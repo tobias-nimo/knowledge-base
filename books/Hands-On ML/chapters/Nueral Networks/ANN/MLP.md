@@ -1,13 +1,13 @@
 # MLP
 By stacking multiple [[Perceptron|perceptrons]], we obtain a **multilayer perceptron**, or #MLP: an ANN composed of **an input layer, one or more hidden layers, and an output layer** of artificial neurons. This added depth allows it to learn **nonlinear** patterns that a single perceptron cannot, such as the XOR problem.
 
-![[9-6.png]]
+![[handson-9-6.png]]
 > The XOR classification problem and an MLP that solves it.
 
 ## Architecture
 The layers between the input and the output are called **hidden layers** (originally made of TLUs). The layers close to the input are usually called the **lower layers**, and the ones close to the outputs the **upper layers**.
 
-![[9-7.png]]
+![[handson-9-7.png]]
 > Architecture of a MLP with two inputs, one hidden layer of four neurons, and three output neurons.
 
 The signal flows in only one direction (from inputs to outputs), so this architecture is a **feedforward neural network**, or #FNN.
@@ -51,7 +51,7 @@ Today, many activation functions are used. The most common are:
 - **Hyperbolic tangent**: $\tanh(z)=2\sigma(2z)-1$. Like the sigmoid, it is smooth and differentiable, but its outputs range from –1 to 1. Because its outputs are centered around zero, optimization often converges faster than with the sigmoid.
 - **Rectified Linear Unit (ReLU)**: $\text{ReLU}(z)=\max(0,z)$. Although it is not differentiable at $z=0$, this is rarely an issue in practice. Because it is simple to compute and does not saturate for positive inputs, it helps mitigate the vanishing gradient problem and has become the default activation function for most neural networks.
 
-![[9-8.png]]
+![[handson-9-8.png]]
 > Activation functions (left) and their derivatives (right).
 
 > [!note] Why do we need them?

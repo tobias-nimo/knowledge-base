@@ -26,7 +26,7 @@ exploration_set.plot(
 plt.show()
 ```
 
-![[2-12.png]]
+![[handson-2-12.png]]
 
 Our brains are very good at spotting patterns in pictures, but you may need to **play around with visualization parameters** to make the patterns stand out...
 
@@ -40,7 +40,7 @@ exploration_set.plot(
 plt.show()
 ```
 
-![[2-13.png]]
+![[handson-2-13.png]]
 
 ## Look for Correlations
 If the dataset is not too large, you can easily compute the standard correlation coefficient between every pair of numerical attributes using the `corr()` method:

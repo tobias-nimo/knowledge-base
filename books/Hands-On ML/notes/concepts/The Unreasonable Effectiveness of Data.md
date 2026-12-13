@@ -1,7 +1,7 @@
 # The Unreasonable Effectiveness of Data
 In a famous paper published in 2001, Microsoft researchers Michele Banko and Eric Brill showed that very different machine learning algorithms, including fairly simple ones, performed almost identically well on a complex problem once they were given enough data.
 
-![[1-21.png]]
+![[handson-1-21.png]]
 
 As the authors put it, “these results suggest that we may want to reconsider the trade-off between spending time and money on algorithm development versus spending it on corpus development”.
 

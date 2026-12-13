@@ -82,4 +82,4 @@ plt.plot(X, y, "b.")
 plt.show()
 ```
 
-![[4-2.png]]
+![[handson-4-2.png]]

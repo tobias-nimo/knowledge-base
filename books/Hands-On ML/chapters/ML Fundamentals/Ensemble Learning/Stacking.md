@@ -3,11 +3,11 @@
 
 The idea is simple: instead of averaging or voting, you feed the base predictors' outputs into a final model — called a **blender** — that learns how to best combine them into the final prediction.
 
-![[6-11.png]]
+![[handson-6-11.png]]
 
 To train the blender you build a **blending training set** whose input features are the base predictors' outputs and whose targets are copied from the original training set. Regardless of how many features the original data has, this set contains **one input feature per base predictor**.
 
-![[6-12.png]]
+![[handson-6-12.png]]
 
 >[!warning] Use out-of-sample predictions
 > The blender must be trained on **out-of-sample predictions** — predictions each base predictor makes on instances it did *not* see during its own training. 
@@ -16,7 +16,7 @@ To train the blender you build a **blending training set** whose input features 
 
 You can also stack **several blenders** into a layer (e.g. one linear regression, one random forest) and add another blender on top of them to produce the final prediction. This *multilayer* stacking can squeeze out a bit more performance, at the cost of more training time and system complexity.
 
-![[6-13.png]]
+![[handson-6-13.png]]
 
 ## In Scikit-Learn
 Scikit-Learn provides `StackingClassifier` and `StackingRegressor`. 

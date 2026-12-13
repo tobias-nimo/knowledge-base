@@ -47,7 +47,7 @@ Turn raw source material (book/paper/course excerpts) into a note that matches t
 ## Figures
 
 - Embed with `![[name.png]]` (Obsidian embed syntax), on its own line where the source places the figure.
-- Figures live in a **per-book/source `figures/` folder**, named by the source's own numbering (e.g. `3-4.png`, `1-23.png`).
+- Figures live in a **per-book/source `figures/` folder**. For books, name them `<book>-<source numbering>.png` so they're identifiable across the vault (e.g. `handson-3-4.png`, `dsdm-1-1.png`, `handson-P-1.png`). Book prefixes: `handson` = Hands-On ML, `dsdm` = DS Design Manual. A new book gets a new short lowercase prefix — confirm it with the user.
 - Captions/explanations of a figure go in a `>` blockquote **immediately below** the embed, not in the embed itself.
 - If a referenced figure file doesn't exist yet, still add the `![[…]]` embed and **tell the user it's missing** so they can drop the image in.
 

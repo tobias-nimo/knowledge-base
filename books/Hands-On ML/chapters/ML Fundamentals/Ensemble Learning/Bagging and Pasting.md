@@ -10,7 +10,7 @@ Once trained, the ensemble predicts a new instance by aggregating all prediction
 - **Most frequent** prediction for classification (*statistical mode*)
 - **Average** for regression
 
-![[6-4.png]]
+![[handson-6-4.png]]
 > Predictors can be trained — and make predictions — in parallel across CPU cores or servers, allowing bagging and pasting to scale very well.
 
 
@@ -49,7 +49,7 @@ bag_clf.fit(X_train, y_train)
 [...] # plot the decision boundary
 ```
 
-![[6-5.png]]
+![[handson-6-5.png]]
 > A single decision tree (left) versus a bagging ensemble of 500 trees (right). The ensemble has comparable bias but smaller variance — roughly the same number of training errors, but a far **less irregular decision boundary**.
 
 >[!note] Notes

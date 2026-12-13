@@ -3,7 +3,7 @@
 
 Consider this unlabeled dataset with five clearly visible blobs:
 
-![[8-2.png]]
+![[handson-8-2.png]]
 
 Let's train a `KMeans` clusterer on it:
 
@@ -58,7 +58,7 @@ kmeans.transform(X_new).round(2)
 
 Plotting the decision boundaries gives the following figure:
 
-![[8-3.png]]
+![[handson-8-3.png]]
 > k-means decision boundaries; each centroid is marked with an ×. Most instances get assigned to the right cluster, but a few near the boundaries are probably mislabeled.
 
 > [!warning]
@@ -79,7 +79,7 @@ The final centroid positions represent the center of each discovered group, and 
 
 The algorithm is **guaranteed to converge** in a finite (usually small) number of steps: at each iteration, both step 3 and step 4 can only decrease or maintain the mean squared distance between instances and their closest centroids.
 
-![[8-4.png]]
+![[handson-8-4.png]]
 > The k-means algorithm: centroids initialized randomly (top left), instances labeled (top right), centroids updated (center left), and so on — close to optimal in just three iterations.
 
 >[!tip] Computational complexity
@@ -88,7 +88,7 @@ The algorithm is **guaranteed to converge** in a finite (usually small) number o
 ## Centroid Initialization
 Although convergence is guaranteed, it is **not necessarily guaranteed to the best solution**: depending on the random initialization, it may converge to a *local optimum*.
 
-![[8-5.png]]
+![[handson-8-5.png]]
 > Two suboptimal solutions caused by unlucky centroid initializations.
 
 There are a few ways to mitigate the risk of a bad initialization:
@@ -141,7 +141,7 @@ minibatch_kmeans.fit(X)
 ## Finding the Optimal Number of Clusters
 So far we've set $k = 5$ because it was obvious from looking at the data, but in general it won't be so easy to know the correct number of clusters — and the result can be quite bad if you set it to the wrong value:
 
-![[8-6.png]]
+![[handson-8-6.png]]
 > Too small a k merges separate clusters (left); too large a k chops clusters into pieces (right).
 
 You can't just pick the $k$ with the lowest inertia: **inertia keeps decreasing as $k$ increases** (more clusters means each instance is closer to its centroid). Instead, use the **silhouette score**: the mean *silhouette coefficient* over all instances.
@@ -159,12 +159,12 @@ silhouette_score(X, kmeans.labels_) # 0.655517642572828
 [...] # plot silhouette scores for different numbers of clusters
 ```
 
-![[8-8.png]]
+![[handson-8-8.png]]
 > k = 4 is very good, but k = 5 is quite good too, and much better than 6 or 7.
 
 Even more informative is the **silhouette diagram**: every instance's silhouette coefficient, sorted by cluster and by coefficient value. Each cluster is a *knife shape* — its **height** is the number of instances, its **width** the sorted coefficients (wider is better).
 
-![[8-9.png]]
+![[handson-8-9.png]]
 > Silhouette diagrams for various k. When most of a cluster's instances stop short of the mean silhouette score (dashed line), the cluster is bad — its instances are much too close to other clusters.
 
 Here $k = 3$ and $k = 6$ give bad clusters, while $k = 4$ and $k = 5$ look good. Even though $k = 4$ has a slightly higher overall score, $k = 5$ yields clusters of similar sizes — so it seems like the better choice.
@@ -176,7 +176,7 @@ Despite being **fast and scalable**, k-means is not perfect:
 - You need to **specify the number of clusters**.
 - It doesn't behave well when clusters have **varying sizes, different densities, or non-spherical shapes**.
 
-![[8-10.png]]
+![[handson-8-10.png]]
 > k-means fails to cluster three ellipsoidal blobs properly: the left solution chops off 25% of the middle cluster; the right one is terrible despite having a lower inertia.
 
 Depending on the data, different algorithms may perform better — on elliptical clusters, [[Gaussian Mixtures|Gaussian mixture models]] work great.

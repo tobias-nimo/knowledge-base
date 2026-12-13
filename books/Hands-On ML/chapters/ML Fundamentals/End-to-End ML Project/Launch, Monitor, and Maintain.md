@@ -35,7 +35,7 @@ predictions = final_model_reloaded.predict(new_data)
 
 A more flexible option is to wrap the model in a dedicated **web service** queried through a REST-API.
 
-![[2-21.png]]
+![[handson-2-21.png]]
 
 Another popular strategy is to **deploy to the cloud** (e.g., Google's Vertex-AI). This gives you a web service that handles load balancing and scaling for you.
 

@@ -43,7 +43,7 @@ dbscan.components_
 
 With `eps=0.05` the result is disappointing: lots of anomalies and seven different clusters. Widening each instance's neighborhood by increasing `eps` to 0.2 gives a perfect clustering:
 
-![[8-13.png]]
+![[handson-8-13.png]]
 > DBSCAN clustering using two different neighborhood radiuses.
 
 ### Predicting New Instances
@@ -74,7 +74,7 @@ knn.predict_proba(X_new)
 
 We trained the classifier only on the core instances, but we could also have used all the instances, or all but the anomalies — the choice depends on the final task.
 
-![[8-14.png]]
+![[handson-8-14.png]]
 > Decision boundary between the two clusters (the crosses are the four new instances).
 
 Since there is no anomaly in the classifier's training set, it **always picks a cluster**, even for instances far away from both. To fix this, introduce a **maximum distance** using the `kneighbors()` method, which returns the distances and indices of the k-nearest training instances:

@@ -33,7 +33,7 @@ ConfusionMatrixDisplay.from_predictions(y_train, y_train_pred)
 plt.show() # figure 3-9 (left)
 ```
 
-![[3-9.png]]
+![[handson-3-9.png]]
 > **Left:** raw confusion matrix. **Right:** the same matrix normalized by row.
 
 Most images sit on the **main diagonal**, meaning they were classified correctly. But the cell for class 5 looks a bit darker than the others — this could mean the model makes more errors on 5s, or simply that there are fewer 5s in the dataset. To remove that ambiguity, we can **normalize each row by its sum** (the total number of images of that true class):
@@ -56,7 +56,7 @@ ConfusionMatrixDisplay.from_predictions(y_train, y_train_pred,
 plt.show() # figure 3-10 (left)
 ```
 
-![[3-10.png]]
+![[handson-3-10.png]]
 > Confusion matrix with **errors only**. **Left:** normalized by row. **Right:** normalized by column.
 
 The column for class 8 is now very bright, confirming that many images get misclassified as 8s — in fact it's the most common misclassification for almost every class.
@@ -85,7 +85,7 @@ X_bb = X_train[(y_train == cl_b) & (y_train_pred == cl_b)] # true 5s, pred 5
 [...] # plot all four blocks in a confusion matrix style
 ```
 
-![[3-11.png]]
+![[handson-3-11.png]]
 > Some images of 3s and 5s organized like a confusion matrix.
 
 Most of the misclassified digits look like obvious errors. This is probably because we used a plain `SGDClassifier`, a **linear model**: it assigns a weight per class to each pixel and sums the weighted pixel intensities to score a new image. Since 3s and 5s differ by only a few pixels, this model confuses them easily.

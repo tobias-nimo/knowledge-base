@@ -13,7 +13,7 @@ The book is organized into two parts:
 
 If you want to reach one topic as quickly as possible, the figure below shows which chapters to read first, and which ones you can safely skip.
 
-![P-1.png](figures/P-1.png)
+![handson-P-1.png](figures/handson-P-1.png)
 > Each track is the shortest path to its topic — follow the arrows and skip the rest.
 
 >[!tip] Online content 🌐

@@ -20,7 +20,7 @@ y_train_mod = X_train               # clean targets
 y_test_mod = X_test
 ```
 
-![[3-12.png]]
+![[handson-3-12.png]]
 > A noisy input image (left) and the target clean image (right).
 
 Now we train the classifier and let it clean up the first test image:
@@ -36,5 +36,5 @@ plot_digit(clean_digit)
 plt.show()
 ```
 
-![[3-13.png]]
+![[handson-3-13.png]]
 > The cleaned-up image — close enough to the target!

@@ -3,14 +3,14 @@ Baseball has a major influence on data science thanks to its **extensive statist
 
 The full historical record is at [baseball-reference.com](http://www.baseball-reference.com).
 
-![[1-1.png]]
+![[dsdm-1-1.png]]
 > Statistical information on Babe Ruth's performance: season-by-season batting, pitching, and fielding records, plus team and award information.
 
 ## What the data contains
 - **Performance statistics** for every player who ever stepped on the field: season summaries of batting, pitching, and fielding, plus teams and awards.
 - **Metadata** on each player's life and career: vital statistics (height, weight, handedness), lifespan (when/where born and died), salary for every season, and transaction data (how they came to be the property of each team).
 
-![[1-2.png]]
+![[dsdm-1-2.png]]
 > Personal information on every major league player.
 
 ## Questions you could ask

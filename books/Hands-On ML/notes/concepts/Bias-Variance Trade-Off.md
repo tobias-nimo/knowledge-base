@@ -9,4 +9,4 @@ Increasing a model’s complexity will typically increase its variance and reduc
 Conversely, reducing a model’s complexity (or increasing regularization) increases its
 bias and reduces its variance. This is why it's called the #bias-variance-trade-off.
 
-![[4-17.png]]
+![[handson-4-17.png]]

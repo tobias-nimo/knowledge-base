@@ -23,7 +23,7 @@ Beyond [[PCA]], [[Random Projection|random projection]], and [[LLE]], Scikit-Lea
 
 ---
 
-![[7-11.png]]
+![[handson-7-11.png]]
 > Reducing the [[Swiss Roll]] to 2D with various techniques:
 > -  #MDS flattens it without losing its global curvature
 > - #Isomap drops the curvature entirely

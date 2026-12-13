@@ -1,7 +1,7 @@
 # Iris Dataset
 The **iris dataset** is a famous dataset containing the **sepal and petal length and width of 150 iris flowers** of three species: *Iris setosa*, *Iris versicolor*, and *Iris virginica*.
 
-![[4-23.png]]
+![[handson-4-23.png]]
 
 You can load it from Scikit-Learn with `load_iris`:
 

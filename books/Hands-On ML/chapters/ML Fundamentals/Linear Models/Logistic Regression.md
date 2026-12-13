@@ -10,7 +10,7 @@ $$
 \sigma(t) = \frac{1}{1 + \exp(-t)}
 $$
 
-![[4-22.png]]
+![[handson-4-22.png]]
 
 Once the model has estimated the probability $\hat{p}$ that an instance belongs to the positive class, the prediction $\hat{y}$ is straightforward:
 $$
@@ -99,7 +99,7 @@ plt.plot([decision_boundary, decision_boundary], [0, 1], "k:", label="Decision b
 plt.show()
 ```
 
-![[4-24.png]]
+![[handson-4-24.png]]
 
 The decision boundary is at around 1.6 cm, where both probabilities equal 50%. Above it the model predicts virginica, below it predicts not — even when it isn't very confident around ~1 and ~2 cm.
 
@@ -137,7 +137,7 @@ contour = plt.contour(x0, x1, zz, cmap=plt.cm.brg)
 plt.show()
 ```
 
-![[4-25.png]]
+![[handson-4-25.png]]
 > The dashed line marks the 50% decision boundary where $\theta_0 + \theta_1 x_1 + \theta_2 x_2 = 0$; each parallel line marks a fixed probability, from 15% to 90%.
 
 > [!tip] Regularization

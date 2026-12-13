@@ -1,6 +1,6 @@
 # New York Taxi Records
 A database of every trip by every cab in one of the world's greatest cities.
-![[1-6.png]]
+![[dsdm-1-6.png]]
 > Representative fields: pickup and drop-off points, distances, and fares.
 
 ## What the data contains

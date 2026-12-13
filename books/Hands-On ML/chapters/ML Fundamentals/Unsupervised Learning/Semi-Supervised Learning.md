@@ -40,7 +40,7 @@ representative_digit_idx = X_digits_dist.argmin(axis=0)
 X_representative_digits = X_train[representative_digit_idx]
 ```
 
-![[8-12.png]]
+![[handson-8-12.png]]
 > The fifty most representative instances (one per cluster).
 
 Now we look at each image and **manually label it**:

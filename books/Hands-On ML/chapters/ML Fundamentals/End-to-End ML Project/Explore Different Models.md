@@ -86,7 +86,7 @@ A more reliable alternative is **k-fold cross-validation**.
 
 The training set is split into _k_ non-overlapping subsets called _folds_. The model is trained _k_ times. Each time, a different fold is used for validation while the remaining _k − 1_ folds are used for training. The final result is a collection of _k_ evaluation scores instead of a single score.
 
-![[2-20.png]]
+![[handson-2-20.png]]
 
 Scikit-Learn provides the `cross_val_score()` function to perform #cross-validation:
 

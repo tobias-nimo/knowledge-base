@@ -8,4 +8,4 @@ These criteria are not exclusive; you can combine them in any way you like. For 
 
 The following picture summarizes the various classifications of ML systems:
 
-![[1-20.png]]
+![[handson-1-20.png]]

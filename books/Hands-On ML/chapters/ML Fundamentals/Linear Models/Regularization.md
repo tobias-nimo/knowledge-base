@@ -84,7 +84,7 @@ model.fit(X, y)
 model.predict([[1.5]])
 ```
 
-![[4-18.png]]
+![[handson-4-18.png]]
 > Linear (left) and polynomial (right) ridge models at various $\alpha$ levels. Increasing $\alpha$ leads to flatter, more reasonable predictions: **less variance but more bias**.
 
 ## Lasso Regression
@@ -142,7 +142,7 @@ sgd_reg.fit(X, y.ravel())
 sgd_reg.predict([[1.5]])
 ```
 
-![[4-19.png]]
+![[handson-4-19.png]]
 > Linear (left) and polynomial (right) lasso models at various $\alpha$ levels.
 
 ## Elastic Net Regression

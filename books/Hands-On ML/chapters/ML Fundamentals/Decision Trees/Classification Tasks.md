@@ -19,7 +19,7 @@ tree_clf.fit(X_iris, y_iris)
 
 The trained model produces the following **decision boundaries** (always orthogonal to an axis):
 
-![[5-2.png]]
+![[handson-5-2.png]]
 > The thick vertical line is the root split; the dashed line is the depth-1 right split. Because `max_depth=2`, the tree stops here — bumping it to `3` would let each depth-2 node add one more boundary (the two vertical dotted lines).
 
 You can **visualize the trained tree** like this:
@@ -39,7 +39,7 @@ export_graphviz(
 Source.from_file("iris_tree.dot")
 ```
 
-![[5-1.png]]
+![[handson-5-1.png]]
 > The iris decision tree. To classify a flower, start at the **root node** (depth 0) and follow the questions down until you reach a **leaf node**, where the `class` attribute indicates the predicted class.
 
 Each node carries a few useful attributes:

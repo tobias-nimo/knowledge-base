@@ -111,7 +111,7 @@ gm.score_samples(X).round(2)
 >
 >To estimate the probability that an instance will fall within a particular region, you would have to integrate the PDF over that region (if you do so over the entire space of possible instance locations, the result will be 1).
 
-![[8-15.png]]
+![[handson-8-15.png]]
 > Cluster means, decision boundaries (dashed lines), and density contours of a trained Gaussian mixture model.
 
 ### Constraining the Covariance Matrices
@@ -126,7 +126,7 @@ You can reduce the difficulty of the task by **limiting the range of shapes and 
 - `"tied"` — all clusters share the same shape, size, and orientation (one common covariance matrix).
 - `"full"` (default) — each cluster gets its own unconstrained covariance matrix, which means that they can take on any shape, size, and orientation.
 
-![[8-16.png]]
+![[handson-8-16.png]]
 > Gaussian mixtures for tied clusters (left) and spherical clusters (right).
 
 >[!warning] Computational complexity
@@ -143,7 +143,7 @@ anomalies = X[densities < density_threshold]
 
 Too many false positives → lower the threshold; too many false negatives → increase it. This is the usual [[Performance Measures#Precision/Recall Curve|precision/recall trade-off]].
 
-![[8-17.png]]
+![[handson-8-17.png]]
 > Anomaly detection using a Gaussian mixture model (anomalies shown as stars).
 
 > [!tip] Improve robustness by removing outliers
@@ -166,7 +166,7 @@ gm.bic(X) # 8189.733705221636
 gm.aic(X) # 8102.508425106598
 ```
 
-![[8-19.png]]
+![[handson-8-19.png]]
 > AIC and BIC for different numbers of clusters k: both are lowest when k = 3, so it is most likely the best choice.
 
 ## Bayesian GMMs
@@ -191,7 +191,7 @@ Only three clusters get non-zero weights, and they are almost identical to the o
 
 For example, let's see what happens if we use a Bayesian Gaussian mixture model to cluster the [[Moons|moons dataset]]:
 
-![[8-20.png]]
+![[handson-8-20.png]]
 > Fitting a Gaussian mixture to non-ellipsoidal clusters.
 
 Oops! The algorithm desperately searches for ellipsoids and finds eight clusters instead of two. The density estimation is not too bad, but it fails to identify the two moons; use an algorithm like [[DBSCAN]] instead.

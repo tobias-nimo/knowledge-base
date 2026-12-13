@@ -143,7 +143,7 @@ similarities.round(2)
 
 The following figure shows the 10 cluster centers found by k-means:
 
-![[2-19.png]]
+![[handson-2-19.png]]
 
 
 

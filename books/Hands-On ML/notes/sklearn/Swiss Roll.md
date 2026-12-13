@@ -3,7 +3,7 @@ The **Swiss roll** is a Scikit-Learn toy dataset used to illustrate **manifold l
 
 It's the classic example for showing why simple projections fail: squashing the roll onto a plane just crushes the layers together, whereas manifold learning techniques can **unroll it** back into a flat sheet.
 
-![[7-4.png]]
+![[handson-7-4.png]]
 > The Swiss roll dataset: a 2D manifold rolled up in 3D space.
 
 You generate it with `make_swiss_roll`:

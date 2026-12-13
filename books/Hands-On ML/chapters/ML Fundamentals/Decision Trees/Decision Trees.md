@@ -43,7 +43,7 @@ tree_clf1.fit(X_moons, y_moons)
 tree_clf2.fit(X_moons, y_moons)
 ```
 
-![[5-3.png]]
+![[handson-5-3.png]]
 > Decision boundaries of an unregularized tree (left, overfitting) and a regularized tree with `min_samples_leaf=5` (right, generalizes better).
 
 > [!tip] No data preparation needed
@@ -68,7 +68,7 @@ Trees love **orthogonal decision boundaries** (every split is perpendicular to a
 
 For example, a linearly separable dataset is split easily as-is, but after rotating it 45° the boundary becomes unnecessarily convoluted and likely won't generalize.
 
-![[5-7.png]]
+![[handson-5-7.png]]
 > [[Iris|Iris dataset]] (petal length and width only): before (left) and after a 45° rotation (right). Both trees fit perfectly, but the rotated one generalizes poorly.
 
 One fix: **scale the data, then apply PCA**, which rotates the features to reduce their correlation — often (not always) making things easier for trees.
@@ -93,13 +93,13 @@ tree_clf_pca.fit(X_iris_rotated, y_iris)
 [...] # plot the decision boundaries
 ```
 
-![[5-8.png]]
+![[handson-5-8.png]]
 > After #standardization  and #PCA rotation, the tree fits the iris dataset well using essentially a single feature $z_1$.
 
 ### High Variance
 The main issue with trees is high variance: **small changes to the hyperparameters or data can produce very different models**. Because Scikit-Learn's training is stochastic (it randomly selects the features to evaluate at each node), even retraining on the *exact same data* can yield a very different tree — unless you set `random_state`.
 
-![[5-9.png]]
+![[handson-5-9.png]]
 > Retraining the same model on the same data may produce a very different tree.
 
 Luckily, averaging predictions over many trees reduces variance significantly. Such an ensemble of trees is called a [[Random Forests]] — one of the most powerful models available.

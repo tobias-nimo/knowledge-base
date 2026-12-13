@@ -59,6 +59,6 @@ softmax_reg.predict([[5, 2]]) # array([2])
 softmax_reg.predict_proba([[5, 2]]).round(2) # array([[0. , 0.04, 0.96]])
 ```
 
-![[4-26.png]]
+![[handson-4-26.png]]
 > Softmax **decision boundaries** between any two classes are linear. The curved lines show the *Iris versicolor* probability.
 

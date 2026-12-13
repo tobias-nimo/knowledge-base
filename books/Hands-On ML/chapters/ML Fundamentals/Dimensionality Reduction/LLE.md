@@ -20,7 +20,7 @@ lle = LocallyLinearEmbedding(n_components=2, n_neighbors=10, random_state=42)
 X_unrolled = lle.fit_transform(X_swiss)
 ```
 
-![[7-10.png]]
+![[handson-7-10.png]]
 > Unrolled Swiss roll using LLE. 
 
 The roll is completely unrolled, and distances between instances are **locally well preserved**. On a larger scale, though, distances are not preserved — the result should be a rectangle, not this stretched and twisted band. Still, LLE modeled the manifold quite well.

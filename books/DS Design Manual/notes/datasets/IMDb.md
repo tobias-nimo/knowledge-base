@@ -1,10 +1,10 @@
 # IMDb
 The Internet Movie Database ([imdb.com](https://www.imdb.com)) provides crowdsourced and curated data on all aspects of the motion picture industry: over 3.3 million movies and TV programs and 6.5 million people.
 
-![[1-3.png]]
+![[dsdm-1-3.png]]
 > Representative film data from IMDb.
 
-![[1-4.png]]
+![[dsdm-1-4.png]]
 > Representative actor data from IMDb.
 
 ## What the data contains

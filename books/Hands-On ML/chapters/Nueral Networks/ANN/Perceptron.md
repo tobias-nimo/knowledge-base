@@ -10,7 +10,7 @@ z = w_1 x_1 + w_2 x_2 + \cdots + w_n x_n + b = \mathbf{w}^{\!\top}\mathbf{x} + b
 $$
 then applies a **step function** to the result: $h_{\mathbf{w}}(\mathbf{x}) = \text{step}(z)$.
 
-![[9-4.png]]
+![[handson-9-4.png]]
 > The **model parameters** are the input weights $\mathbf{w}$ and the bias term $b$.
 
 The most common step function is the **Heaviside** function; sometimes the **sign** function is used instead (both assume a threshold of 0):
@@ -34,7 +34,7 @@ A single TLU can already do **linear binary classification**: it computes a line
 ## Architecture
 A perceptron is composed of **one or more TLUs organized in a single layer**, where every TLU is connected to every input. Such a layer is called a fully connected layer, or dense layer. The inputs constitute the **input layer**, and since the layer of TLUs produces the final outputs, it's the **output layer**.
 
-![[9-5.png]]
+![[handson-9-5.png]]
 > Architecture of a perceptron with two inputs and three output neurons. This perceptron classifies instances simultaneously into three different binary classes, which makes it a multilabel classifier.
 
 Thanks to linear algebra, the outputs of a whole layer can be computed for **several instances at once**:

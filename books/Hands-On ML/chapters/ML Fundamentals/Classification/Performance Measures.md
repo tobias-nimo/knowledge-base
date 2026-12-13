@@ -84,7 +84,7 @@ array(
 
 If you are confused about the confusion matrix, the figure below illustrates its main components in the context of this example.
 
-![[3-3.png]]
+![[handson-3-3.png]]
 
 ## Precision, Recall and F1 Score
 #precision is the accuracy of the positive predictions:
@@ -127,7 +127,7 @@ In some contexts you mostly care about precision, and in other contexts you real
 
 To understand this trade-off, let's look at **how most classifiers make their decisions**. For each instance, they compute a score using a decision function. If that score is greater than a threshold, the instance is assigned to the positive class; otherwise it's assigned to the negative class.
 
-![[3-4.png]]
+![[handson-3-4.png]]
 
 Instead of `predict()`, you can call `decision_function()` to get each instance's score, then threshold it yourself:
 
@@ -163,7 +163,7 @@ plt.vlines(threshold, 0, 1.0, "k", "dotted", label="threshold")
 plt.show()
 ```
 
-![[3-5.png]]
+![[handson-3-5.png]]
 
 Another way to choose a trade-off is to **plot precision directly against recall**, or #PR curve:
 
@@ -172,7 +172,7 @@ plt.plot(recalls, precisions, linewidth=2, label="Precision/Recall curve")
 plt.show()
 ```
 
-![[3-6.png]]
+![[handson-3-6.png]]
 
 Suppose you **aim for 90% precision**. Search for the lowest threshold that achieves it using `argmax()`:
 
@@ -227,7 +227,7 @@ plt.plot([fpr_90], [tpr_90], "ko", label="Threshold for 90% precision")
 plt.show()
 ```
 
-![[3-7.png]]
+![[handson-3-7.png]]
 
 The dotted line is the **ROC curve of a purely random classifier**; a good classifier stays as far from it as possible (toward the top-left corner). Once again there's a trade-off: **the higher the recall (TPR), the more false positives (FPR)**. 
 
@@ -277,7 +277,7 @@ plt.plot(recalls, precisions, "--", linewidth=2, label="SGD")
 plt.show()
 ```
 
-![[3-8.png]]
+![[handson-3-8.png]]
 
 The random forest's PR curve comes much closer to the **top-right corner**, so it's clearly superior to the SGD classifier.
 

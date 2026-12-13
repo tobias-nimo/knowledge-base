@@ -4,7 +4,7 @@ Machine Learning systems can be classified according to the amount and type of s
 ## Supervised learning
 In #supervised-learning, the training set you feed to the algorithm includes the desired solutions, called **labels** or **targets**.
 
-![[1-5.png]]
+![[handson-1-5.png]]
 
 Typical supervised learning tasks are: 
 - **Classification**—assigning labels to new instances based on a labeled training set (see Figure 1-5).
@@ -13,7 +13,7 @@ Typical supervised learning tasks are:
 ## Unsupervised learning
 In #unsupervised-learning, as you might guess, the **training data is unlabeled**. The system tries to learn without a teacher.
 
-![[1-7.png]]
+![[handson-1-7.png]]
 
 Common unsupervised learning tasks are: 
 - **Clustering**—detecting groups of similar entities (see Figure 1-7).
@@ -26,7 +26,7 @@ Common unsupervised learning tasks are:
 ## Semi-supervised learning
 Since labeling data is usually time-consuming and costly, you will often have plenty of unlabeled instances, and few labeled instances. Some algorithms can deal with data that’s **partially labeled**. This is called #semi-supervised-learning.
 
-![[1-10.png]]
+![[handson-1-10.png]]
 
 Some photo-hosting services, such as **Google Photos**, are good examples of this. Once you upload all your family photos to the service, it automatically recognizes that the same person A shows up in photos 1, 5, and 11, while another person B shows up in photos 2, 5, and 7. This is the unsupervised part of the algorithm (clustering). Now all the system needs is for you to tell it who these people are. Just add one label per person and it is able to name everyone in every photo, which is useful for searching photos.
 
@@ -35,7 +35,7 @@ Most semi-supervised learning algorithms are combinations of unsupervised and su
 ## Self-supervised learning
 Another approach to machine learning involves actually **generating a fully labeled dataset from a fully unlabeled one**. Again, once the whole dataset is labeled, any supervised learning algorithm can be used. This approach is called #self-supervised-learning.
 
-![[1-11.png]]
+![[handson-1-11.png]]
 
 For example, if you have a large dataset of unlabeled images, you can randomly mask a small part of each image and then train a model to recover the original image. During training, the masked images are used as the inputs to the model, and the original images are used as the labels.
 
@@ -49,6 +49,6 @@ Let's imagine you want to build a pet-species classifier but only have many unla
 ## Reinforcement learning
 Here the learning system, called an **agent**, can observe the **environment**, select and perform **actions**, and get **rewards** in return (or penalties in the form of negative rewards). It must then learn by itself what is the best strategy, called a **policy**, to get the most reward over time. A policy defines what action the agent should choose when it is in a given situation.
 
-![[1-12.png]]
+![[handson-1-12.png]]
 
 DeepMind’s **AlphaGo** program is a good example of #reinforcement-learning.

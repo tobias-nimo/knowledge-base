@@ -22,7 +22,7 @@ A machine learning system can only learn effectively if it is trained on a **set
 ## Overfitting
 #overfitting means that the model **performs well on the training data, but it does not generalize well**.
 
-![[1-23.png]]
+![[handson-1-23.png]]
 
 **Complex models** can detect subtle patterns in the data, but if the training set is noisy, or if it is too small then the model is likely to detect patterns in the noise itself. Obviously these patterns will not generalize to new instances.
 
@@ -37,7 +37,7 @@ Here are possible solutions:
 ## Underfitting
 #underfitting is the opposite of overfitting: it occurs when your **model is too simple to learn the underlying structure of the data**.
 
-![[G-1.png]]
+![[handson-G-1.png]]
 
 Here are the main solutions:
 - Select a more powerful model, with more parameters.
